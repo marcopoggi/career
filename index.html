@@ -1,166 +1,577 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Marco Poggi - Career</title>
-    <meta name="description" content="Marco Poggi — AI Engineer: AI agents, agentic workflows, MCP integrations, LLM-powered platforms, and evals &amp; quality gates for AI-generated code.">
-    <meta property="og:title" content="Marco Poggi — AI Engineer">
-    <meta property="og:description" content="AI Engineer with 4+ years shipping production software: AI agents, agentic workflows, MCP, tool calling, and evals.">
-    <meta property="og:type" content="website">
-    <meta name="theme-color" content="#0c0a09">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="css/main.css">
-    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22><rect width=%2264%22 height=%2264%22 rx=%2212%22 fill=%22%231c1917%22/><path d=%22M22 18 L40 32 L22 46%22 fill=%22none%22 stroke=%22%23e5484d%22 stroke-width=%227%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22/></svg>">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<title>Marco Poggi · AI Engineer and full-stack developer</title>
+<meta name="description" content="Marco Poggi, AI Engineer and full-stack developer in Buenos Aires. I break problems that look impossible into pieces that work.">
+<link rel="canonical" href="https://marcopoggi.github.io/career/">
+<link rel="alternate" type="text/markdown" href="https://marcopoggi.github.io/career/llms.txt" title="Plain-text profile for AI tools">
+<link rel="me" href="https://linkedin.com/in/marcopoggi-dev">
+<link rel="me" href="https://github.com/marcopoggi">
+<meta name="theme-color" content="#0b0c0f">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://marcopoggi.github.io/career/">
+<meta property="og:title" content="Marco Poggi · AI Engineer and full-stack developer">
+<meta property="og:description" content="Marco Poggi, AI Engineer and full-stack developer in Buenos Aires. I break problems that look impossible into pieces that work.">
+<meta property="og:image" content="https://marcopoggi.github.io/career/img/og-marco-poggi.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Marco Poggi, AI Engineer and full-stack developer, Buenos Aires.">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Marco Poggi",
+  "jobTitle": "AI Engineer",
+  "description": "AI Engineer and full-stack developer in Buenos Aires. Works like a lab: explores options, proposes the one that fits the business, and builds it into production. LLMs in production since the first public APIs.",
+  "url": "https://marcopoggi.github.io/career/",
+  "email": "mailto:mpoggideveloper@gmail.com",
+  "sameAs": [
+    "https://linkedin.com/in/marcopoggi-dev",
+    "https://github.com/marcopoggi"
+  ],
+  "worksFor": {
+    "@type": "Organization",
+    "name": "ITCrowd"
+  },
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Buenos Aires",
+    "addressCountry": "AR"
+  },
+  "knowsLanguage": [
+    "es",
+    "en"
+  ],
+  "knowsAbout": [
+    "Large language models",
+    "LLM integration",
+    "AI agents",
+    "Tool calling",
+    "Model Context Protocol",
+    "Amazon Bedrock",
+    "OpenAI API",
+    "Workflow automation",
+    "Geospatial data analytics",
+    "Python",
+    "Django",
+    "TypeScript",
+    "React",
+    "Ruby on Rails",
+    "Rust",
+    "PostgreSQL",
+    "Elasticsearch",
+    "AWS",
+    "Keycloak"
+  ]
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&family=Figtree:wght@400;500;600&family=Martian+Mono:wdth,wght@87.5,400;87.5,500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #0b0c0f; --fg: #ece7de; --muted: #8f8b84;
+    --accent: #f2a54a; --on-accent: #1a1206; --fail: #d9553a;
+    --paper: #f2ede4; --ink: #1c1b18; --ink-muted: #5f594f; --rust: #9a4f0c;
+    --serif: "Bricolage Grotesque", system-ui, sans-serif;
+    --sans: "Figtree", system-ui, sans-serif;
+    --mono: "Martian Mono", ui-monospace, monospace;
+    --bar: 64px; --pad: clamp(20px, 4vw, 64px);
+  }
+  * { box-sizing: border-box; }
+  html { background: var(--bg); scroll-behavior: smooth; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.5 var(--sans); -webkit-font-smoothing: antialiased; overflow-x: hidden; }
+  a { color: inherit; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 2px; }
+  .vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+  /* ---------- Hero ---------- */
+  .hero { position: relative; }
+  .stage { position: relative; min-height: 100vh; min-height: 100svh; padding: var(--pad); padding-bottom: calc(var(--bar) + var(--pad)); display: flex; flex-direction: column; justify-content: flex-end; overflow: hidden; }
+  .js .hero { height: 560vh; }
+  .js .stage { position: sticky; top: 0; height: 100vh; height: 100svh; }
+  #gl { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+  .glow { position: absolute; left: var(--gx, 70%); top: var(--gy, 45%); width: 120vmax; height: 120vmax; transform: translate(-50%, -50%); pointer-events: none; opacity: var(--go, 0);
+    background: radial-gradient(circle, rgba(242,165,74,.30) 0, rgba(242,165,74,.10) 12%, rgba(242,165,74,0) 34%); }
+  .vignette { position: absolute; inset: 0; pointer-events: none; background: linear-gradient(to top, rgba(11,12,15,.92) 0, rgba(11,12,15,.0) 46%), linear-gradient(to bottom, rgba(11,12,15,.7) 0, rgba(11,12,15,0) 22%); }
+
+  .byline, .where { position: absolute; top: var(--pad); margin: 0; font: 500 12px/1.4 var(--mono); letter-spacing: .06em; text-transform: uppercase; z-index: 2; }
+  .byline { left: var(--pad); }
+  .byline strong { display: block; font: 400 26px/1 var(--serif); letter-spacing: 0; text-transform: none; color: var(--fg); margin-bottom: 6px; }
+  .byline span, .where { color: var(--muted); }
+  .where { right: var(--pad); text-align: right; }
+
+  .copy { position: relative; z-index: 2; max-width: 1100px; }
+  h1 { font: 400 clamp(40px, 5.6vw, 104px)/.98 var(--serif); letter-spacing: -.01em; margin: 0 0 28px; max-width: 13.5em; text-wrap: balance; }
+  h1 em { font-style: italic; color: var(--accent); }
+  .steps { list-style: none; margin: 0; padding: 0; display: grid; gap: 28px; }
+  .key { display: block; font: 500 12px/1 var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin-bottom: 10px; }
+  .key b { color: var(--accent); font-weight: 500; }
+  .steps > li[data-i="2"] .key b { color: var(--fail); }
+  .cap { font: 400 clamp(30px, 3.6vw, 60px)/1.02 var(--serif); margin: 0; max-width: 14em; text-wrap: balance; }
+  .sub { margin: 12px 0 0; color: var(--muted); max-width: 34em; font-size: 15px; }
+
+  /* JS: one step at a time, stacked in the same slot */
+  .js .copy { display: grid; }
+  .js .copy > * { grid-area: 1 / 1; align-self: end; }
+  .js .steps { display: grid; }
+  .js .steps > li { grid-area: 1 / 1; align-self: end; opacity: 0; transform: translateY(18px); transition: opacity .5s ease, transform .6s cubic-bezier(.2,.7,.2,1); pointer-events: none; }
+  .js h1 { transition: opacity .5s ease, transform .6s ease; }
+  .js .stage[data-s="0"] .steps > li[data-i="0"] { opacity: 1; transform: none; }
+  .js .stage[data-s="0"] .steps > li[data-i="0"] .cap { font: 400 18px/1.4 var(--sans); color: var(--muted); }
+  .js .stage[data-s="0"] .steps { transform: translateY(0); }
+  .js .stage:not([data-s="0"]) h1 { opacity: 0; transform: translateY(-20px); pointer-events: none; }
+  .js .stage[data-s="0"] h1 { margin-bottom: calc(var(--li0, 100px) + 28px); }
+  .js .stage[data-s="0"] .steps > li[data-i="0"] .cap { max-width: 26em; }
+  .js .stage[data-s="1"] li[data-i="1"], .js .stage[data-s="2"] li[data-i="2"], .js .stage[data-s="3"] li[data-i="3"],
+  .js .stage[data-s="4"] li[data-i="4"], .js .stage[data-s="5"] li[data-i="5"] { opacity: 1; transform: none; pointer-events: auto; }
+
+  /* ---------- Bar: progress through the loop + contact, always one tap away ---------- */
+  .bar { position: fixed; left: 0; right: 0; bottom: 0; height: var(--bar); z-index: 10; display: flex; align-items: center; justify-content: space-between; gap: 16px;
+    padding: 0 var(--pad); background: rgba(11,12,15,.94); -webkit-backdrop-filter: blur(14px) saturate(1.2); backdrop-filter: blur(14px) saturate(1.2); box-shadow: 0 -1px 0 rgba(236,231,222,.08); }
+  .loop { list-style: none; display: flex; gap: 4px; margin: 0; padding: 0; align-items: center; }
+  .loop button { appearance: none; background: none; border: 0; color: var(--muted); font: 500 12px/1 var(--mono); letter-spacing: .06em; text-transform: lowercase; padding: 8px 10px; min-height: 32px; cursor: pointer; display: inline-flex; align-items: center; gap: 8px; }
+  .loop button::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: currentColor; opacity: .45; }
+  .loop button:hover { color: var(--fg); }
+  .loop button[aria-current="step"] { color: var(--fg); }
+  .loop button[aria-current="step"]::before { opacity: 1; background: var(--accent); box-shadow: 0 0 10px var(--accent); }
+  .loop li[data-i="2"] button[aria-current="step"]::before { background: var(--fail); box-shadow: 0 0 10px var(--fail); }
+  .loop .sep { color: var(--muted); opacity: .5; font: 12px var(--mono); }
+  .act { display: flex; align-items: center; gap: 6px; }
+  .act a, .act button { font: 500 14px/1 var(--sans); text-decoration: none; padding: 0 14px; height: 40px; display: inline-flex; align-items: center; border-radius: 2px; white-space: nowrap; }
+  .act .cv { color: var(--fg); }
+  .act .cv:hover { text-decoration: underline; text-underline-offset: 4px; }
+  .act .mail { background: var(--accent); color: var(--on-accent); font-weight: 600; }
+  .act .mail:hover { background: #ffb866; }
+  .act .lang { appearance: none; background: none; border: 0; color: var(--muted); font: 500 13px/1 var(--mono); cursor: pointer; padding: 0 10px; min-width: 40px; justify-content: center; }
+  .act .lang:hover { color: var(--fg); }
+
+  /* ---------- First section: paper, ink ---------- */
+  .work { position: relative; color: var(--ink); padding: 0 var(--pad) calc(var(--bar) + 96px);
+    background: linear-gradient(to bottom, var(--bg) 0, #2a1d10 70px, #b98a55 150px, var(--paper) 240px) no-repeat, var(--paper); }
+  .work-in { max-width: 1320px; margin: 0 auto; padding-top: 300px; display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); gap: 32px 64px; }
+  .work h2 { font: 400 clamp(48px, 5.4vw, 96px)/.95 var(--serif); margin: 0; letter-spacing: -.01em; }
+  .work h2 + p { color: var(--ink-muted); margin: 18px 0 0; max-width: 22em; }
+  .work-head { position: sticky; top: 48px; align-self: start; }
+  .does { list-style: none; margin: 0; padding: 0; counter-reset: d; }
+  .does li { counter-increment: d; display: grid; grid-template-columns: 56px minmax(0, 1fr); gap: 0 20px; padding: 30px 0 32px; border-top: 1px solid rgba(28,27,24,.18); }
+  .does li:last-child { border-bottom: 1px solid rgba(28,27,24,.18); }
+  .does li::before { content: "0" counter(d); font: 500 13px/2.4 var(--mono); color: var(--rust); }
+  .does h3 { font: 400 clamp(26px, 2.6vw, 40px)/1.08 var(--serif); margin: 0; text-wrap: balance; }
+  .does p { grid-column: 2; margin: 10px 0 0; font: 400 13px/1.5 var(--mono); color: var(--ink-muted); }
+  .how { grid-column: 1 / -1; margin-top: 72px; display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); gap: 32px 64px; }
+  .how h3 { font: 400 clamp(32px, 3vw, 48px)/1 var(--serif); margin: 0; }
+  .how ol { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px; }
+  .how li span { display: block; font: italic 400 clamp(30px, 2.8vw, 44px)/1 var(--serif); color: var(--ink); margin-bottom: 10px; }
+  .how li span::after { content: " →"; font-style: normal; color: var(--rust); }
+  .how li:last-child span::after { content: ""; }
+  .how li p { margin: 0; color: var(--ink-muted); font-size: 15px; }
+  .facts { grid-column: 1 / -1; margin-top: 72px; padding-top: 24px; border-top: 1px solid rgba(28,27,24,.18); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 32px; font: 400 13px/1.5 var(--mono); color: var(--ink-muted); }
+  .facts a { color: var(--ink); text-underline-offset: 4px; }
+
+  /* ---------- Phone ---------- */
+  @media (max-width: 760px) {
+    :root { --bar: 60px; --pad: 20px; }
+    .where { display: none; }
+    .byline strong { font-size: 24px; }
+    h1 { font-size: clamp(36px, 10.4vw, 46px); }
+    .cap { font-size: clamp(30px, 9vw, 40px); }
+    .loop { gap: 0; }
+    .loop button { font-size: 0; gap: 0; padding: 8px 4px; min-width: 24px; min-height: 40px; justify-content: center; }
+    .loop .sep { display: none; }
+    .act { gap: 2px; }
+    .act a, .act button { padding: 0 10px; font-size: 14px; }
+    .act .lang { padding: 0 6px; min-width: 32px; }
+    .work-in, .how { grid-template-columns: minmax(0, 1fr); padding-top: 270px; }
+    .how { padding-top: 0; margin-top: 56px; }
+    .how ol { grid-template-columns: minmax(0, 1fr); gap: 22px; }
+    .work-head { position: static; }
+    .does li { grid-template-columns: 36px minmax(0, 1fr); gap: 0 10px; padding: 24px 0; }
+    .facts { flex-direction: column; }
+  }
+  @media (max-width: 360px) { .loop { display: none; } .bar { justify-content: flex-end; } }
+
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    .js .hero { height: auto; }
+    .js .stage { position: relative; height: auto; min-height: 100svh; }
+    .js .steps > li, .js h1 { transition: none; }
+  }
+  /* Reduced motion: still, complete — every step listed at once */
+  .rm .copy, .rm .steps { display: grid; }
+  .rm .copy > *, .rm .steps > li { grid-area: auto !important; opacity: 1 !important; transform: none !important; pointer-events: auto !important; }
+  .rm .stage h1 { opacity: 1 !important; transform: none !important; margin-bottom: 28px !important; }
+  .rm .stage { padding-top: 140px; }
+  .rm .steps { gap: 22px; }
+  .rm .vignette { background: linear-gradient(to right, rgba(11,12,15,.88), rgba(11,12,15,.2) 65%); }
+  .rm .cap { font-size: clamp(24px, 2.4vw, 36px); }
+  .rm .steps > li[data-i="0"] .cap { font: 400 clamp(24px, 2.4vw, 36px)/1.02 var(--serif) !important; color: var(--fg) !important; }
+  /* type variant 3 */
+  h1, .cap, .work h2, .does h3, .how h3, .how li span, .byline strong { font-weight: 700; font-stretch: 82%; letter-spacing: -.03em; } .does h3, .how li span { font-weight: 600; } .how li span, h1 em { font-style: normal; } .key, .does p, .facts { font-size: 11.5px; }
+</style>
+<script>document.documentElement.classList.add("js"); if (matchMedia("(prefers-reduced-motion: reduce)").matches) document.documentElement.classList.add("rm");</script>
 </head>
 <body>
-    <a class="skip-link" href="#hero">Skip to content</a>
-    <div class="scroll-progress" aria-hidden="true"></div>
 
-    <!-- Header -->
-    <header class="site-header">
-        <div class="container header-inner">
-            <a href="#hero" class="brand">MP<span class="brand-dot">.</span></a>
-            <nav class="site-nav" aria-label="Main" data-nav-links>
-                <!-- Nav links rendered from data.json -->
-            </nav>
-            <div class="header-actions">
-                <a class="social-link" href="https://github.com/marcopoggi" target="_blank" rel="noopener" aria-label="GitHub">
-                    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
-                </a>
-                <a class="social-link" href="https://linkedin.com/in/marcopoggi-dev" target="_blank" rel="noopener" aria-label="LinkedIn">
-                    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 1 1 0-4.124 2.062 2.062 0 0 1 0 4.124zM7.119 20.452H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.225 0z"/></svg>
-                </a>
-                <div class="language-toggle" role="group" aria-label="Language">
-                    <button class="lang-btn active" data-lang="en">EN</button>
-                    <button class="lang-btn" data-lang="es">ES</button>
-                </div>
-            </div>
-        </div>
-    </header>
+<header class="hero" id="top">
+  <div class="stage" data-s="0">
+    <canvas id="gl" aria-hidden="true"></canvas>
+    <div class="glow" aria-hidden="true"></div>
+    <div class="vignette" aria-hidden="true"></div>
 
-    <main>
-        <!-- Hero Section -->
-        <section id="hero" class="hero">
-            <div class="container">
-                <div class="hero-content">
-                    <p class="hero-badge" data-hero-badge>
-                        <span class="badge-dot" aria-hidden="true"></span>
-                        <span data-text='{"en":"Available for remote work","es":"Disponible para trabajo remoto"}'>Available for remote work</span>
-                    </p>
-                    <h1 class="hero-title">
-                        <span data-hero-title>Marco Poggi</span>
-                    </h1>
-                    <h2 class="hero-subtitle">
-                        <span class="typewriter" data-hero-subtitle>AI Engineer</span><span class="type-cursor" aria-hidden="true"></span>
-                    </h2>
-                    <p class="hero-description">
-                        <span data-hero-description>AI Engineer with 4+ years shipping production software for international clients.</span>
-                    </p>
+    <p class="byline"><strong>Marco Poggi</strong><span data-es="Ingeniero de IA · Full-stack">AI Engineer · Full-stack developer</span></p>
+    <p class="where" data-es="Buenos Aires · UTC−3 · remoto">Buenos Aires · UTC−3 · remote</p>
 
-                    <div class="hero-cta">
-                        <a href="#contact" class="button primary">
-                            <span data-text='{"en":"Get In Touch","es":"Contactar"}'>Get In Touch</span>
-                        </a>
-                        <a href="#projects" class="button secondary">
-                            <span data-text='{"en":"View Work","es":"Ver Trabajos"}'>View Work</span>
-                        </a>
-                        <a href="cv.html" class="button secondary">
-                            <span data-text='{"en":"View CV","es":"Ver CV"}'>View CV</span>
-                        </a>
-                    </div>
+    <div class="copy">
+      <h1 data-es="Parto problemas que parecen <em>imposibles</em> en piezas que funcionan.">I break problems that look <em>impossible</em> into pieces that work.</h1>
+      <ol class="steps" aria-label="How a problem gets solved" data-es-label="Cómo se resuelve un problema">
+        <li data-i="0">
+          <span class="key"><b>01</b> · idea</span>
+          <p class="cap" data-es="Todo problema difícil empieza como un nudo. Bajá y mirá cómo lo trabajo.">Every hard problem starts as one big knot. Scroll to see how I work on it.</p>
+        </li>
+        <li data-i="1">
+          <span class="key"><b>02</b> · <span data-es="prueba">test</span></span>
+          <p class="cap" data-es="Lo parto en piezas que puedo probar de a una.">I cut it into pieces I can test one at a time.</p>
+          <p class="sub" data-es="Mitad arte, mitad ciencia: primero pruebo, después decido.">Half art, half science: I try first, then decide.</p>
+        </li>
+        <li data-i="2">
+          <span class="key"><b>03</b> · <span data-es="falla">fail</span></span>
+          <p class="cap" data-es="Algunas fallan. Ahí aparece dónde está el problema de verdad.">Some fail. That shows me where the real problem is.</p>
+        </li>
+        <li data-i="3">
+          <span class="key"><b>04</b> · <span data-es="arreglo">fix</span></span>
+          <p class="cap" data-es="Arreglo lo que se rompió y vuelvo a probar.">I fix what broke and try again.</p>
+          <p class="sub" data-es="Equivocarse es parte del trabajo, no el final.">Getting it wrong is part of the work, not the end of it.</p>
+        </li>
+        <li data-i="4">
+          <span class="key"><b>05</b> · <span data-es="mejora">improve</span></span>
+          <p class="cap" data-es="Lo que anda, lo sigo mejorando hasta que aguanta.">What works, I keep improving until it holds.</p>
+        </li>
+        <li data-i="5">
+          <span class="key"><b>06</b> · <span data-es="solución">solution</span></span>
+          <p class="cap" data-es="Una respuesta clara.">One clear answer.</p>
+        </li>
+      </ol>
+    </div>
+  </div>
+</header>
 
-                    <div class="hero-stats" data-hero-stats>
-                        <!-- Stats rendered from data.json -->
-                    </div>
-                </div>
-            </div>
-        </section>
+<nav class="bar" aria-label="Progress and contact" data-es-label="Progreso y contacto">
+  <ol class="loop" aria-label="Where you are in the loop" data-es-label="En qué parte del ciclo estás">
+    <li data-i="0"><button type="button" data-go="0" aria-current="step">idea</button></li>
+    <li data-i="1"><button type="button" data-go="1" data-es="prueba">test</button></li>
+    <li data-i="2"><button type="button" data-go="2" data-es="falla">fail</button></li>
+    <li data-i="3"><button type="button" data-go="3" data-es="arreglo">fix</button></li>
+    <li data-i="4"><button type="button" data-go="4" data-es="mejora">improve</button></li>
+    <li data-i="5"><button type="button" data-go="5" data-es="solución">solution</button></li>
+  </ol>
+  <div class="act">
+    <a class="cv" href="cv.pdf" download>CV <span class="vh">(PDF)</span></a>
+    <a class="mail" href="mailto:mpoggideveloper@gmail.com" data-es="Escribime">Email me</a>
+    <button type="button" class="lang" id="lang" aria-pressed="false" aria-label="Ver en español">ES</button>
+  </div>
+</nav>
 
-        <!-- Overview Section -->
-        <section id="overview" class="overview">
-            <div class="container">
-                <header class="section-header">
-                    <p class="section-eyebrow"><span class="eyebrow-num">01</span><span data-text='{"en":"About","es":"Sobre mí"}'>About</span></p>
-                    <h2 class="section-title"><span data-overview-title>What I Do</span></h2>
-                </header>
-                <div class="overview-grid" data-overview-cards>
-                    <!-- Overview cards rendered from data.json -->
-                </div>
-            </div>
-        </section>
+<main>
+  <section class="work" id="work" aria-labelledby="work-h">
+    <div class="work-in">
+      <div class="work-head">
+        <h2 id="work-h" data-es="Cómo pienso">How I think</h2>
+        <p data-es="Como en un laboratorio: pruebo varias ideas, me quedo con la que sirve y la construyo de verdad.">Like a lab: I try several ideas, keep the one that fits and build it for real.</p>
+      </div>
+      <ol class="does">
+        <li><h3 data-es="Me gustan los problemas donde otros se trabaron.">I like the problems other people got stuck on.</h3>
+          <p data-es="Un proceso que se hace a mano, un trabajo con datos que nunca termina, una idea que nadie sabe por dónde empezar.">Work still done by hand, a data job that never finishes, an idea nobody knows where to start.</p></li>
+        <li><h3 data-es="Empiezo por el negocio, no por la herramienta.">I start from the business, not the tool.</h3>
+          <p data-es="La mejor idea es la que resuelve el problema real, no la más ingeniosa.">The best idea is the one that solves the real problem, not the cleverest one.</p></li>
+        <li><h3 data-es="Cuento que algo va a fallar, y lo preparo para eso.">I expect things to fail, and plan for it.</h3>
+          <p data-es="Una carga de datos enorme que siempre explotaba: la partí en piezas, cada una con seguimiento, y ahora termina.">A huge data run kept blowing up. I split it into tracked pieces, and now it finishes.</p></li>
+        <li><h3 data-es="Muestro lo que hago y por qué.">I show what I'm doing and why.</h3>
+          <p data-es="Ves las opciones que probé, las que fallaron y por qué elegí una.">You see the options I tried, the ones that failed and why I picked one.</p></li>
+        <li><h3 data-es="Pienso mejor lejos de la pantalla.">I think better away from the screen.</h3>
+          <p data-es="Las ideas necesitan naturaleza. Pegado a la compu no se despeja la cabeza.">Ideas need nature. You can't clear your head stuck at a computer.</p></li>
+      </ol>
+      <div class="how">
+        <h3 data-es="Cómo trabajo">How I work</h3>
+        <ol>
+          <li><span data-es="Explorar">Explore</span><p data-es="Despliego las opciones y las pruebo.">Lay out the options and try them.</p></li>
+          <li><span data-es="Proponer">Propose</span><p data-es="Traigo la que mejor le sirve al negocio.">Bring back the one that fits the business best.</p></li>
+          <li><span data-es="Aplicar">Apply</span><p data-es="La construyo en el sistema real y la mantengo andando.">Build it into the real system and keep it working.</p></li>
+        </ol>
+      </div>
+      <div class="facts">
+        <a href="cv.html" data-es="Proyectos y detalles en el CV">Projects and details in the CV</a>
+        <a href="mailto:mpoggideveloper@gmail.com">mpoggideveloper@gmail.com</a>
+      </div>
+    </div>
+  </section>
+</main>
 
-        <!-- Experience Section -->
-        <section id="experience" class="experience">
-            <div class="container">
-                <header class="section-header">
-                    <p class="section-eyebrow"><span class="eyebrow-num">02</span><span data-text='{"en":"Career","es":"Carrera"}'>Career</span></p>
-                    <h2 class="section-title"><span data-experience-title>Experience</span></h2>
-                </header>
-                <div class="experience-list" data-experience-list>
-                    <!-- Experience entries rendered from data.json -->
-                </div>
-            </div>
-        </section>
+<script>
+(() => {
+  const root = document.documentElement;
+  const RM = root.classList.contains("rm");
+  const hero = document.querySelector(".hero");
+  const stage = document.querySelector(".stage");
+  const canvas = document.getElementById("gl");
+  const glow = document.querySelector(".glow");
+  const loopBtns = [...document.querySelectorAll(".loop button")];
+  const STOPS = [0, 0.16, 0.36, 0.5, 0.63, 0.76];
+  const PHONE = matchMedia("(max-width: 760px)").matches;
+  const state = { p: 0, ps: RM ? 0.44 : 0, t: 0, s: -1, running: false, gl: null };
 
-        <!-- Projects Section -->
-        <section id="projects" class="projects">
-            <div class="container">
-                <header class="section-header">
-                    <p class="section-eyebrow"><span class="eyebrow-num">03</span><span data-text='{"en":"Portfolio","es":"Portfolio"}'>Portfolio</span></p>
-                    <h2 class="section-title"><span data-projects-title>Selected Work</span></h2>
-                </header>
-                <div class="projects-grid" data-projects-list>
-                    <!-- Project cards rendered from data.json -->
-                </div>
-            </div>
-        </section>
+  /* ---------- Language ---------- */
+  function setLang(es) {
+    root.lang = es ? "es" : "en";
+    document.querySelectorAll("[data-es]").forEach((el) => {
+      if (el.dataset.en === undefined) el.dataset.en = el.innerHTML;
+      el.innerHTML = es ? el.dataset.es : el.dataset.en;
+    });
+    document.querySelectorAll("[data-es-label]").forEach((el) => {
+      if (el.dataset.enLabel === undefined) el.dataset.enLabel = el.getAttribute("aria-label");
+      el.setAttribute("aria-label", es ? el.dataset.esLabel : el.dataset.enLabel);
+    });
+    const b = document.getElementById("lang");
+    b.textContent = es ? "EN" : "ES";
+    b.setAttribute("aria-pressed", String(es));
+    b.setAttribute("aria-label", es ? "Switch to English" : "Ver en español");
+    try { localStorage.setItem("lang", es ? "es" : "en"); } catch (e) {}
+    measure();
+  }
+  function initLang() {
+    let saved = null;
+    try { saved = localStorage.getItem("lang"); } catch (e) {}
+    if (saved === "es" || (!saved && /^es\b/.test(new URLSearchParams(location.search).get("lang") || ""))) setLang(true);
+    document.getElementById("lang").addEventListener("click", () => setLang(root.lang !== "es"));
+  }
 
-        <!-- Skills Section -->
-        <section id="skills" class="skills">
-            <div class="container">
-                <header class="section-header">
-                    <p class="section-eyebrow"><span class="eyebrow-num">04</span><span data-text='{"en":"Stack","es":"Stack"}'>Stack</span></p>
-                    <h2 class="section-title"><span data-skills-title>Technical Skills</span></h2>
-                </header>
-                <div class="skills-grid" data-skills-list>
-                    <!-- Skill categories rendered from data.json -->
-                </div>
-            </div>
-        </section>
+  /* ---------- Scroll → progress ---------- */
+  function readProgress() {
+    const r = hero.getBoundingClientRect();
+    const span = r.height - innerHeight;
+    return span > 0 ? Math.min(1, Math.max(0, -r.top / span)) : 0;
+  }
+  function stageOf(p) {
+    let s = 0;
+    STOPS.forEach((v, i) => { if (p >= v - 0.001) s = i; });
+    return s;
+  }
+  function setStage(s) {
+    if (s === state.s) return;
+    state.s = s;
+    stage.dataset.s = s;
+    if (s === 0) measure();
+    loopBtns.forEach((b, i) => (i === s ? b.setAttribute("aria-current", "step") : b.removeAttribute("aria-current")));
+  }
+  function goTo(i) {
+    if (RM) { document.querySelector('.steps > li[data-i="' + i + '"]').scrollIntoView({ block: "center" }); return; }
+    const top = hero.offsetTop + (hero.offsetHeight - innerHeight) * (i === 0 ? 0 : STOPS[i] + 0.05);
+    scrollTo({ top, behavior: "smooth" });
+  }
 
-        <!-- Contact Section -->
-        <section id="contact" class="contact">
-            <div class="container">
-                <header class="section-header">
-                    <p class="section-eyebrow"><span class="eyebrow-num">05</span><span data-text='{"en":"Contact","es":"Contacto"}'>Contact</span></p>
-                    <h2 class="section-title"><span data-contact-title>Let's Work Together</span></h2>
-                </header>
-                <div class="contact-content">
-                    <p class="contact-description">
-                        <span data-contact-description>I'm available for full-time remote opportunities and freelance projects. If you're putting AI agents to real work — tooling, platforms, or the quality gates around them — let's talk.</span>
-                    </p>
-                    <div class="contact-info" data-contact-info>
-                        <!-- Contact info rendered from data.json -->
-                    </div>
-                    <div class="contact-links" data-contact-links>
-                        <!-- Contact links rendered from data.json -->
-                    </div>
-                </div>
-            </div>
-        </section>
-    </main>
+  /* ---------- Particle field: one huge slab of tracked chunks ---------- */
+  function rng(seed) {
+    return () => { seed |= 0; seed = (seed + 0x6d2b79f5) | 0; let t = Math.imul(seed ^ (seed >>> 15), 1 | seed);
+      t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
+  }
+  function ballPoint(r) {
+    let x, y, z, d;
+    do { x = r() * 2 - 1; y = r() * 2 - 1; z = r() * 2 - 1; d = x * x + y * y + z * z; } while (d > 1 || d < 1e-4);
+    const k = Math.pow(r(), 0.9) / Math.sqrt(d);
+    return [x * k, y * k, z * k];
+  }
+  function buildField() {
+    const CX = 26, CZ = 18, L = PHONE ? [6, 3, 6] : [9, 4, 9];
+    const per = L[0] * L[1] * L[2], n = CX * CZ * per, r = rng(7);
+    const pos = new Float32Array(n * 4), chunk = new Float32Array(n * 4), sph = new Float32Array(n * 4);
+    let o = 0;
+    for (let ix = 0; ix < CX; ix++) for (let iz = 0; iz < CZ; iz++) {
+      const cx = ix - (CX - 1) / 2, cz = iz - (CZ - 1) / 2, cr = r(), fail = r() < 0.09 ? 1 : 0;
+      for (let a = 0; a < L[0]; a++) for (let b = 0; b < L[1]; b++) for (let c = 0; c < L[2]; c++) {
+        pos.set([((a + 0.5) / L[0] - 0.5) * 0.96, ((b + 0.5) / L[1] - 0.5) * 0.42, ((c + 0.5) / L[2] - 0.5) * 0.96, cr * 0.6 + r() * 0.4], o);
+        chunk.set([cx, cz, cr, fail], o);
+        sph.set([...ballPoint(r), r()], o);
+        o += 4;
+      }
+    }
+    return { n, pos, chunk, sph };
+  }
 
-    <footer class="site-footer">
-        <div class="container footer-inner">
-            <span>© <span data-year>2026</span> Marco Poggi</span>
-            <span class="footer-meta" data-text='{"en":"Buenos Aires, Argentina · UTC-3","es":"Buenos Aires, Argentina · UTC-3"}'>Buenos Aires, Argentina · UTC-3</span>
-        </div>
-    </footer>
+  const VS = `
+  attribute vec4 aPos; attribute vec4 aChunk; attribute vec4 aSph;
+  uniform mat4 uView, uProj; uniform float uP, uT, uSize;
+  varying vec3 vCol; varying float vA;
+  void main(){
+    float p = uP;
+    float ex = smoothstep(.16,.34,p) * (1. - .8*smoothstep(.63,.75,p));
+    float fail = aChunk.w;
+    float f = fail * smoothstep(.37,.47,p) * (1. - smoothstep(.51,.61,p));
+    float shrink = 1. - .62*smoothstep(.63,.76,p);
+    vec3 c = vec3(aChunk.x, 0., aChunk.y);
+    vec3 pos = c*(1. + .55*ex) + vec3(0., (aChunk.z-.5)*1.6*ex, 0.) + aPos.xyz*(1. - .25*ex);
+    pos.y += sin(uT*.5 + c.x*.33 + c.z*.21) * .06 * (1. - ex);
+    pos *= shrink;
+    pos += (vec3(0., -2.4, .8) + aSph.xyz*1.6) * f;
+    float k = clamp((p - .75 - aPos.w*.1) / .08, 0., 1.);
+    k = k*k*(3. - 2.*k);
+    float a = uT*.25 + aSph.w*.4;
+    vec3 s = aSph.xyz * .46;
+    s.xz = mat2(cos(a), -sin(a), sin(a), cos(a)) * s.xz;
+    pos = mix(pos, s + vec3(0., .7, 0.), k);
+    vec4 mv = uView * vec4(pos, 1.);
+    gl_Position = uProj * mv;
+    float d = -mv.z;
+    float sz = uSize * (1. + .5*k + .9*f) / d;
+    gl_PointSize = max(sz, 1.);
+    float flash = fail * smoothstep(.5,.55,p) * (1. - smoothstep(.57,.66,p));
+    vec3 col = mix(vec3(.56,.61,.70), vec3(1., .36, .22), f);
+    col = mix(col, vec3(1., .93, .8), flash);
+    col = mix(col, mix(vec3(1., .62, .25), vec3(1., .9, .7), 1. - length(aSph.xyz)), k);
+    float fog = clamp(1. - (d - 6.) / 30., 0., 1.);
+    vA = mix(.8*fog + .35*f + .6*flash, .85, k) * min(sz, 1.);
+    vCol = col;
+  }`;
+  const FS = `precision mediump float; varying vec3 vCol; varying float vA;
+  void main(){ vec2 q = gl_PointCoord - .5; float r = dot(q,q); if (r > .25) discard; float a = vA * (1. - r*4.); gl_FragColor = vec4(vCol*a, a); }`;
 
-    <script src="js/data.js"></script>
-    <script src="js/main.js"></script>
+  function compile(gl, type, src) {
+    const s = gl.createShader(type);
+    gl.shaderSource(s, src); gl.compileShader(s);
+    if (!gl.getShaderParameter(s, gl.COMPILE_STATUS)) throw new Error(gl.getShaderInfoLog(s));
+    return s;
+  }
+  function attr(gl, prog, name, data) {
+    const loc = gl.getAttribLocation(prog, name);
+    gl.bindBuffer(gl.ARRAY_BUFFER, gl.createBuffer());
+    gl.bufferData(gl.ARRAY_BUFFER, data, gl.STATIC_DRAW);
+    gl.enableVertexAttribArray(loc);
+    gl.vertexAttribPointer(loc, 4, gl.FLOAT, false, 0, 0);
+  }
+  function initGL() {
+    const gl = canvas.getContext("webgl", { antialias: false, alpha: false, powerPreference: "high-performance" });
+    if (!gl) return null;
+    const prog = gl.createProgram();
+    gl.attachShader(prog, compile(gl, gl.VERTEX_SHADER, VS));
+    gl.attachShader(prog, compile(gl, gl.FRAGMENT_SHADER, FS));
+    gl.linkProgram(prog); gl.useProgram(prog);
+    const f = buildField();
+    attr(gl, prog, "aPos", f.pos); attr(gl, prog, "aChunk", f.chunk); attr(gl, prog, "aSph", f.sph);
+    gl.enable(gl.BLEND); gl.blendFunc(gl.ONE, gl.ONE_MINUS_SRC_ALPHA);
+    gl.clearColor(11 / 255, 12 / 255, 15 / 255, 1);
+    const u = {};
+    ["uView", "uProj", "uP", "uT", "uSize"].forEach((k) => (u[k] = gl.getUniformLocation(prog, k)));
+    return { gl, u, n: f.n };
+  }
+
+  /* ---------- Camera ---------- */
+  function perspective(fov, asp, near, far) {
+    const f = 1 / Math.tan(fov / 2), nf = 1 / (near - far);
+    return new Float32Array([f / asp, 0, 0, 0, 0, f, 0, 0, 0, 0, (far + near) * nf, -1, 0, 0, 2 * far * near * nf, 0]);
+  }
+  function lookAt(e, t) {
+    const sub = (a, b) => [a[0] - b[0], a[1] - b[1], a[2] - b[2]];
+    const norm = (v) => { const l = Math.hypot(...v); return v.map((x) => x / l); };
+    const cross = (a, b) => [a[1] * b[2] - a[2] * b[1], a[2] * b[0] - a[0] * b[2], a[0] * b[1] - a[1] * b[0]];
+    const dot = (a, b) => a[0] * b[0] + a[1] * b[1] + a[2] * b[2];
+    const z = norm(sub(e, t)), x = norm(cross([0, 1, 0], z)), y = cross(z, x);
+    return new Float32Array([x[0], y[0], z[0], 0, x[1], y[1], z[1], 0, x[2], y[2], z[2], 0, -dot(x, e), -dot(y, e), -dot(z, e), 1]);
+  }
+  const KEYS = [
+    [0, [0, 2.4, 6.4], [0, -1.3, -4]],
+    [0.32, [0, 7.5, 9.5], [0, 0, -1]],
+    [0.55, [3, 6.2, 8.4], [0, -0.6, 0]],
+    [0.76, [0, 3.6, 10.5], [0, 0.2, 0]],
+    [1, [0, 1.6, 9.2], [0, 0.7, 0]],
+  ];
+  function camera(p) {
+    let i = 0;
+    while (i < KEYS.length - 2 && p > KEYS[i + 1][0]) i++;
+    const [p0, e0, t0] = KEYS[i], [p1, e1, t1] = KEYS[i + 1];
+    let k = Math.min(1, Math.max(0, (p - p0) / (p1 - p0)));
+    k = k * k * (3 - 2 * k);
+    const mix = (a, b) => a.map((v, j) => v + (b[j] - v) * k);
+    const e = mix(e0, e1), t = mix(t0, t1);
+    const end = Math.min(1, Math.max(0, (p - 0.74) / 0.16));
+    if (innerWidth > 760) { t[0] -= 2.6 * end; e[0] -= 2.6 * end; } else { t[1] -= 1.5 * end; }
+    return { e, t };
+  }
+  function project(view, proj, v) {
+    const m = (M, x) => [0, 1, 2, 3].map((r) => M[r] * x[0] + M[4 + r] * x[1] + M[8 + r] * x[2] + M[12 + r] * x[3]);
+    const c = m(proj, m(view, [...v, 1]));
+    return [(c[0] / c[3] * 0.5 + 0.5) * 100, (0.5 - c[1] / c[3] * 0.5) * 100];
+  }
+
+  /* ---------- Render ---------- */
+  function measure() {
+    stage.style.setProperty("--li0", document.querySelector('.steps > li[data-i="0"]').offsetHeight + "px");
+  }
+  function resize() {
+    measure();
+    if (!state.gl) return;
+    const dpr = Math.min(devicePixelRatio || 1, PHONE ? 1.5 : 2);
+    canvas.width = Math.round(canvas.clientWidth * dpr);
+    canvas.height = Math.round(canvas.clientHeight * dpr);
+    state.gl.gl.viewport(0, 0, canvas.width, canvas.height);
+    state.dpr = dpr;
+    draw();
+  }
+  function draw() {
+    const S = state.gl; if (!S) return;
+    const { gl, u } = S, p = state.ps;
+    const asp = canvas.width / canvas.height;
+    const fov = asp < 1 ? 0.95 : 0.82;
+    const proj = perspective(fov, asp, 0.1, 80), cam = camera(p), view = lookAt(cam.e, cam.t);
+    gl.uniformMatrix4fv(u.uView, false, view); gl.uniformMatrix4fv(u.uProj, false, proj);
+    gl.uniform1f(u.uP, p); gl.uniform1f(u.uT, state.t);
+    gl.uniform1f(u.uSize, (PHONE ? 24 : 20) * state.dpr * (canvas.height / state.dpr / 900));
+    gl.clear(gl.COLOR_BUFFER_BIT);
+    gl.drawArrays(gl.POINTS, 0, S.n);
+    const g = project(view, proj, [0, 0.7, 0]);
+    glow.style.setProperty("--gx", g[0] + "%");
+    glow.style.setProperty("--gy", g[1] + "%");
+    glow.style.setProperty("--go", Math.min(1, Math.max(0, (p - 0.84) / 0.1)).toFixed(3));
+  }
+  function frame(now) {
+    if (!state.running) return;
+    state.t = now / 1000;
+    state.p = readProgress();
+    state.ps += (state.p - state.ps) * 0.14;
+    if (Math.abs(state.p - state.ps) < 1e-4) state.ps = state.p;
+    setStage(stageOf(state.ps));
+    draw();
+    requestAnimationFrame(frame);
+  }
+  function setRunning(on) {
+    if (RM || on === state.running) return;
+    state.running = on;
+    if (on) requestAnimationFrame(frame);
+  }
+  function watch() {
+    let visible = true;
+    new IntersectionObserver(([e]) => { visible = e.isIntersecting; setRunning(visible && !document.hidden); }).observe(hero);
+    document.addEventListener("visibilitychange", () => setRunning(visible && !document.hidden));
+  }
+
+  function init() {
+    initLang();
+    loopBtns.forEach((b) => b.addEventListener("click", () => goTo(+b.dataset.go)));
+    try { state.gl = initGL(); } catch (e) { state.gl = null; }
+    addEventListener("resize", resize);
+    resize();
+    if (RM) { setStage(0); return; }
+    state.ps = state.p = readProgress();
+    setStage(stageOf(state.ps));
+    watch();
+    setRunning(true);
+  }
+  init();
+})();
+</script>
 </body>
 </html>

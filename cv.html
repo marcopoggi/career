@@ -3,12 +3,15 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Marco Poggi - CV</title>
-    <meta name="robots" content="noindex">
+    <title>Marco Poggi – AI Engineer CV</title>
+    <meta name="description" content="CV of Marco Poggi, AI Engineer and full-stack developer: LLM applications, AI agents, workflow automation; Python, TypeScript, Ruby on Rails.">
+    <link rel="canonical" href="https://marcopoggi.github.io/career/cv.html">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22><rect width=%2264%22 height=%2264%22 rx=%2212%22 fill=%22%231c1917%22/><path d=%22M22 18 L40 32 L22 46%22 fill=%22none%22 stroke=%22%23e5484d%22 stroke-width=%227%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22/></svg>">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
     <style>
         :root {
             --ink: #1c1917;
@@ -84,10 +87,6 @@
         }
 
         header.cv-head {
-            display: flex;
-            justify-content: space-between;
-            align-items: flex-end;
-            gap: 16px;
             padding-bottom: 18px;
             border-bottom: 2px solid var(--ink);
             margin-bottom: 22px;
@@ -108,10 +107,18 @@
         }
 
         .contact {
-            text-align: right;
             font-size: 12px;
             color: var(--ink-soft);
-            line-height: 1.7;
+            line-height: 1.6;
+            margin-top: 6px;
+        }
+
+        .summary { color: var(--ink-soft); }
+
+        h4 {
+            font-size: 13px;
+            font-weight: 600;
+            margin: 9px 0 4px;
         }
 
         .contact a { color: var(--ink-soft); text-decoration: none; }
@@ -124,26 +131,18 @@
             font-size: 11px;
             font-weight: 500;
             text-transform: uppercase;
-            letter-spacing: 0.1em;
+            letter-spacing: 0;
             color: var(--accent);
             border-bottom: 1px solid var(--rule);
             padding-bottom: 5px;
             margin-bottom: 10px;
         }
 
-        .job-head {
-            display: flex;
-            justify-content: space-between;
-            align-items: baseline;
-            gap: 12px;
-        }
+        h3 { font-size: 14.5px; font-weight: 700; }
 
-        .job-head h3 { font-size: 14.5px; font-weight: 700; }
-
-        .job-head .period {
-            font-family: var(--font-mono);
-            font-size: 11px;
-            color: var(--ink-muted);
+        .job-sub .period {
+            font-weight: 600;
+            color: var(--ink);
             white-space: nowrap;
         }
 
@@ -153,27 +152,14 @@
             margin-bottom: 7px;
         }
 
-        ul { list-style: none; }
+        ul { padding-left: 18px; margin-bottom: 8px; }
 
         ul li {
-            position: relative;
-            padding-left: 16px;
             margin-bottom: 4px;
             color: var(--ink-soft);
         }
 
-        ul li::before {
-            content: '»';
-            position: absolute;
-            left: 0;
-            color: var(--accent);
-            font-family: var(--font-mono);
-            font-size: 12px;
-        }
-
-        ul li strong { color: var(--ink); font-weight: 600; }
-
-        .projects-cv li { margin-bottom: 5px; }
+        ul li::marker { color: var(--accent); }
 
         .skills-table { display: grid; gap: 5px; }
 
@@ -191,17 +177,8 @@
 
         .skills-row dd { color: var(--ink-soft); }
 
-        .two-col {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 0 28px;
-        }
-
         @media (max-width: 700px) {
             .sheet { padding: 32px 24px; margin: 16px 10px 40px; }
-            header.cv-head { flex-direction: column; align-items: flex-start; }
-            .contact { text-align: left; }
-            .two-col { grid-template-columns: 1fr; }
             .skills-row { grid-template-columns: 1fr; gap: 0; }
         }
 
@@ -223,11 +200,13 @@
             .headline { font-size: 12px; }
             .contact { font-size: 10.5px; line-height: 1.55; }
             h2 { font-size: 10px; margin-bottom: 7px; padding-bottom: 4px; }
-            .job-head h3 { font-size: 12.5px; }
+            h3 { font-size: 12.5px; }
             .job-sub { font-size: 11px; margin-bottom: 5px; }
-            section { margin-bottom: 13px; break-inside: avoid; }
-            ul li { margin-bottom: 2.5px; }
-            .projects-cv li { margin-bottom: 3px; }
+            section { margin-bottom: 13px; }
+            h4 { font-size: 11.5px; margin: 6px 0 3px; }
+            ul { margin-bottom: 5px; }
+            ul li { margin-bottom: 2.5px; break-inside: avoid; }
+            h3, h4, .job-sub { break-after: avoid; }
             .skills-table { gap: 3px; }
             a { color: inherit; }
         }
@@ -241,80 +220,114 @@
 
     <main class="sheet">
         <header class="cv-head">
-            <div>
-                <h1>Marco Poggi</h1>
-                <p class="headline">AI Engineer — AI Agents · Agentic Workflows · MCP · Evals</p>
-            </div>
-            <div class="contact">
-                Buenos Aires, Argentina (UTC-3)<br>
-                <a href="mailto:mpoggideveloper@gmail.com">mpoggideveloper@gmail.com</a><br>
-                <a href="https://linkedin.com/in/marcopoggi-dev">linkedin.com/in/marcopoggi-dev</a><br>
-                <a href="https://github.com/marcopoggi">github.com/marcopoggi</a>
-            </div>
+            <h1>Marco Poggi</h1>
+            <p class="headline">AI Engineer | Full-Stack Developer | LLM Applications, AI Agents, Workflow Automation</p>
+            <p class="contact">
+                Buenos Aires, Argentina (UTC-3) · Remote ·
+                <a href="mailto:mpoggideveloper@gmail.com">mpoggideveloper@gmail.com</a> ·
+                <a href="https://linkedin.com/in/marcopoggi-dev">linkedin.com/in/marcopoggi-dev</a> ·
+                <a href="https://github.com/marcopoggi">github.com/marcopoggi</a> ·
+                <a href="https://marcopoggi.github.io/career/">marcopoggi.github.io/career</a>
+            </p>
         </header>
 
         <section>
             <h2>Summary</h2>
-            <p style="color: var(--ink-soft);">
-                AI Engineer with <strong style="color: var(--ink);">4+ years of professional experience</strong> shipping production software
-                for international clients. I build <strong style="color: var(--ink);">AI agents and agentic workflows, MCP integrations, tool calling, and agent-ready APIs</strong>,
-                plus the <strong style="color: var(--ink);">evals and quality gates</strong> that keep AI-generated code reliable.
-                Python, TypeScript, and Ruby in production on AWS. Fully remote with international teams. B2 English level.
+            <p class="summary">
+                AI Engineer and full-stack developer with 4+ years shipping production software for US and Latin American clients.
+                I have shipped LLM features to production since the early OpenAI API, when I replaced a team's self-trained model with an LLM-powered generator.
+                I build products end to end, from a health-coaching platform taken from zero to production in about four months to the geospatial analytics platform
+                I lead today, with its LLM layer on Amazon Bedrock. Core skills: LLM integration, AI agents and tool calling, workflow automation, multi-tenant SaaS,
+                evals and test gates for AI-written code. Python, TypeScript, Ruby on Rails and Rust. English B2.
             </p>
         </section>
 
         <section>
-            <h2>Experience</h2>
-            <div class="job-head">
-                <h3>ITCROWD — AI Engineer · Full Stack Developer</h3>
-                <span class="period">Aug 2022 — Present · Remote</span>
-            </div>
-            <ul>
-                <li>Lead developer on a US client's multi-tenant data platform (<strong>StealthMetrix</strong>): serverless <strong>Python on AWS</strong>, an SDK and CLI, and <strong>agent-ready APIs</strong> that AI agents can operate.</li>
-                <li>Built <strong>agentic workflows</strong> for the engineering team: Claude Code skills, subagents, hooks, and <strong>MCP integrations</strong> for tickets, releases, docs, and E2E smoke tests.</li>
-                <li>Set up <strong>evals and quality gates</strong> for AI-generated code: mutation testing, AI code review agents, and skill evals against a baseline model.</li>
-                <li>Earlier: shipped <strong>LLM-powered products</strong> and backend systems for US and LatAm clients in health, government, and fintech.</li>
-            </ul>
-        </section>
-
-        <section>
-            <h2>Key Projects</h2>
-            <ul class="projects-cv">
-                <li><strong>StealthMetrix · ShadowLytics (USA):</strong> agent-operable platform running Python analyses as AWS Lambdas over geospatial data.</li>
-                <li><strong>SequenceStack (USA):</strong> AI-powered workflow automation platform built from scratch, with LLM steps orchestrated inside user-defined workflows.</li>
-                <li><strong>Everlast (USA):</strong> AI health coaching app — LLM-driven coaching over a flexible JSONB data model with background orchestration.</li>
-                <li><strong>Patriotlink (USA):</strong> platform for U.S. veterans — led a zero-downtime framework upgrade (Rails 5.x → 6.1), high-volume job processing.</li>
-                <li><strong>IBIDS (Dominican Republic):</strong> led the complete migration of a legacy PHP procurement platform; mentored a junior developer.</li>
-                <li><strong>Clavalo (personal):</strong> football predictions platform for the 2026 World Cup, built end to end with an AI-first workflow and deployed with Docker and Kamal.</li>
-            </ul>
-        </section>
-
-        <section>
-            <h2>Technical Skills</h2>
+            <h2>Skills</h2>
             <dl class="skills-table">
-                <div class="skills-row"><dt>AI Engineering</dt><dd>AI agents, agentic workflows, multi-agent orchestration, MCP (Model Context Protocol), LLM integration, tool calling, structured outputs, prompt &amp; context engineering, Claude Code (skills, subagents, hooks), Claude / OpenAI APIs</dd></div>
-                <div class="skills-row"><dt>Evals &amp; Quality</dt><dd>Evals, mutation testing (mutmut, Stryker), AI code review agents, pytest, RSpec, Vitest, E2E browser tests, CI/CD (GitHub Actions)</dd></div>
-                <div class="skills-row"><dt>Languages</dt><dd>Python, Ruby, TypeScript/JavaScript, SQL</dd></div>
-                <div class="skills-row"><dt>Frameworks</dt><dd>Django / DRF, FastAPI, Ruby on Rails, React, Hotwire</dd></div>
-                <div class="skills-row"><dt>Data</dt><dd>PostgreSQL, Redis, DuckDB, Elasticsearch, Celery, Sidekiq</dd></div>
-                <div class="skills-row"><dt>Cloud &amp; Infra</dt><dd>AWS (Lambda, S3, ECR, ECS, EC2), Terraform / Terragrunt, Docker, Keycloak, Kamal</dd></div>
+                <div class="skills-row"><dt>AI / LLM</dt><dd>LLM integration, AI agents, tool calling (function calling), structured outputs (Zod, JSON Schema), MCP (Model Context Protocol), prompt and context engineering, token budgeting, content generation, workflow automation, Claude Code (skills, subagents, hooks)</dd></div>
+                <div class="skills-row"><dt>LLM APIs</dt><dd>OpenAI API, Amazon Bedrock (Converse API), Anthropic Claude API, Google Gemini API, Claude Agent SDK, tiktoken</dd></div>
+                <div class="skills-row"><dt>Evals and testing</dt><dd>Agent and skill evals against a baseline model, mutation testing (mutmut, Stryker), AI code review agents, pytest, RSpec, Vitest, E2E browser tests</dd></div>
+                <div class="skills-row"><dt>Languages</dt><dd>Python, TypeScript, JavaScript, Ruby, Rust, SQL</dd></div>
+                <div class="skills-row"><dt>Backend</dt><dd>Ruby on Rails, Django, Django REST Framework, FastAPI, Express, Hono, REST APIs, OpenAPI, SDK and CLI design, Celery, Sidekiq</dd></div>
+                <div class="skills-row"><dt>Frontend</dt><dd>React, Astro, TanStack Router and Query, Tailwind CSS, Hotwire, PWA</dd></div>
+                <div class="skills-row"><dt>Data and search</dt><dd>PostgreSQL (JSONB), Redis, Elasticsearch, DuckDB, Drizzle ORM, geospatial data</dd></div>
+                <div class="skills-row"><dt>Cloud and platform</dt><dd>AWS (Lambda, S3, ECR, ECS, EC2, CloudWatch, Bedrock), Cloudflare Workers, Terraform, Terragrunt, Docker, GitHub Actions, Kamal, Keycloak (multi-tenant SSO, MFA, token exchange), Twilio, WhatsApp Business API</dd></div>
             </dl>
         </section>
 
         <section>
-            <h2>Strengths</h2>
-            <div class="two-col">
-                <ul>
-                    <li>Turning team workflows into reusable agent skills</li>
-                    <li>Making platforms safe and useful for AI agents</li>
-                    <li>Proving AI-written code with tests that catch breaks</li>
-                </ul>
-                <ul>
-                    <li>Stack-agnostic: picks the right tool for the job</li>
-                    <li>End-to-end ownership: platform, SDK, CLI, infra</li>
-                    <li>Clear communicator in remote, international teams</li>
-                </ul>
-            </div>
+            <h2>Experience</h2>
+            <h3>AI Engineer / Full-Stack Developer, ITCrowd</h3>
+            <p class="job-sub"><span class="period">Aug 2022 – Present</span> · Remote · Software services company, client projects in the US and Latin America</p>
+
+            <h4>StealthMetrix, US client: geospatial intelligence and location-data analytics suite</h4>
+            <ul>
+                <li>Built the suite's analytics platform end to end and lead its development: Python analyses run as AWS Lambda functions over a mission's location data and produce reports, such as where people sleep and work in an area, devices that share places or points of interest, and a device's route over a date range. Analyses run over up to 100M rows; complex ones finish in under 10 minutes. 80 production releases in 12 months.</li>
+                <li>Built its LLM layer: open-weight LLMs on Amazon Bedrock inside the client's AWS account (no customer data leaves it) and OpenAI for development, model settings changeable at runtime, tiktoken token budgeting for a 128K context window, and a fan-out mode with per-call budgets, throttling retries and concurrency caps.</li>
+                <li>Built the mission and area organizer, my first product in the suite: map-based missions that group areas, each pulling datasets from an external location-data provider and from pluggable custom data sources defined as an API call or custom code that can chain calls and filter results.</li>
+                <li>Built the multi-tenant identity service on Keycloak (users, roles, MFA, shared profiles across apps, token exchange between services) and a portal that gives non-technical clients a high-level view of their missions, analyses and reports.</li>
+                <li>Made the suite operable by AI agents (REST API with OpenAPI and llms.txt docs, a Python SDK and a suite-wide CLI) and designed the team's AI-assisted development workflow: a Claude Code plugin with 20+ skills, a review subagent, hooks, MCP integrations, and quality gates (mutation testing, AI code review, evals against a baseline model).</li>
+                <li>Contributed to multi-tenant AWS infrastructure with one AWS account per tenant (ECS, RDS, Terraform, Terragrunt) and to infrastructure agents on the Claude Agent SDK and Amazon Bedrock that propose fixes as pull requests. Stack: Python, Django, PostgreSQL, Celery, Redis, React, TypeScript.</li>
+            </ul>
+
+            <h4>SequenceStack, US client: workflow automation from sequence diagrams</h4>
+            <ul>
+                <li>Moved the product's diagram generation from a self-trained model on AWS to the OpenAI API in its early public days, and built a chat-driven generator of complex sequence diagrams: actors, components and their configuration, actions, connections, events and scenarios.</li>
+                <li>Built and led the Ruby on Rails backend from scratch as its only backend developer: complex business logic, the product's REST API and background workers. Contributed to the React frontend and its design in a two-person frontend team.</li>
+            </ul>
+
+            <h4>Everlast, US client: AI health-coaching back office (HealthTech)</h4>
+            <ul>
+                <li>Built the product from zero to production in about 3–4 months, frontend and backend, in a very small team (Ruby on Rails, PostgreSQL JSONB, Sidekiq).</li>
+                <li>Designed an in-house workflow engine, similar to a basic n8n: coaching managers build programs from message templates, reply options and branches on each client's answer, with the images and videos sent at each step.</li>
+                <li>Used the OpenAI API to adapt messages to each client and program and to generate program content (options, answers, help and progress messages), delivered over Twilio and WhatsApp Business.</li>
+            </ul>
+
+            <h4>IBIDS, Dominican Republic client: data and automation platform for winning public tenders</h4>
+            <ul>
+                <li>Led the full migration of the legacy PHP platform to Ruby on Rails and PostgreSQL, designed the new architecture and mentored a junior developer.</li>
+                <li>Built the tender-opportunities dashboard, smart alerts and an integration with SequenceStack so the client could run its automated processes there.</li>
+            </ul>
+
+            <h4>Patriotlink, US client: directory of free, vetted services for veterans (GovTech)</h4>
+            <ul>
+                <li>Improved the performance of a slow production app, mainly in Elasticsearch: learned it on the job and reworked program search and keyword matching. Led a zero-downtime Rails 5.x to 6.1 upgrade and maintained Sidekiq background jobs.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Projects</h2>
+            <h3>Clavalo: football predictions and mini-games platform (clavalo.com.ar)</h3>
+            <p class="job-sub"><span class="period">Mar 2026 – Present</span> · Co-founder, co-created with a partner · Ruby on Rails 8, Hotwire, SQLite, Solid Queue, Docker, Kamal, PWA</p>
+            <ul>
+                <li>Football predictions platform with 4,500+ registered users and strong reach in Brazil: multi-tournament predictions with automatic scoring, leaderboards, private groups and live match pages; also on Google Play.</li>
+                <li>Six mini-games, including a football-manager career mode in Spanish, English and Portuguese and a guess-the-stadium game built on street-level imagery.</li>
+            </ul>
+
+            <h3>Coconut: AI expense tracker with an LLM chat agent</h3>
+            <p class="job-sub"><span class="period">Nov 2026 – Present</span> · Personal project · TypeScript, LLM tool calling, React 19, Express 5, PostgreSQL, Zod</p>
+            <ul>
+                <li>LLM tool-calling agent that logs, lists and corrects expenses from one chat sentence: Zod-validated tools in an MCP-shaped registry, idempotent retries, timeouts, rate limits, and only merchant names ever sent to the model.</li>
+            </ul>
+
+            <h3>Convocado: multi-tenant SaaS for sports-court bookings (convocado.com.ar)</h3>
+            <p class="job-sub"><span class="period">Nov 2026 – Present</span> · Live in production, alpha · TypeScript, Cloudflare Workers, Hono, Astro, React, Neon Postgres, Mercado Pago</p>
+            <ul>
+                <li>Public booking links, Mercado Pago deposits with OAuth and signed webhooks, subscriptions, staff roles and test-restored daily backups.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Education</h2>
+            <h3>Analista en TIC (ICT Analyst), Universidad Nacional de La Plata</h3>
+            <p class="job-sub"><span class="period">2019 – 2022</span> · Coursework, not completed: left to join ITCrowd</p>
+            <p>Completed core courses: Algorithms and Data Structures, Software Engineering, Computer Architecture, Programming 1 and 2, Python and Python seminars.</p>
+        </section>
+
+        <section>
+            <h2>Languages</h2>
+            <p>Spanish (native) · English (B2, professional working proficiency)</p>
         </section>
     </main>
 </body>
