@@ -12,11 +12,12 @@
 
 AI Engineer / Full-Stack Developer at ITCrowd (software services company), Aug 2022 to present, remote. Client projects:
 
-- StealthMetrix (US), geospatial intelligence and location-data analytics suite: built the analytics platform end to end and lead it. Python analyses run as AWS Lambda functions over up to 100M rows; complex analyses finish in under 10 minutes; 80 production releases in 12 months. Built its LLM layer on Amazon Bedrock (open-weight models inside the client's AWS account) with token budgeting for a 128K context window. Also built the mission and area organizer, pluggable custom data sources, a multi-tenant Keycloak identity service (MFA, token exchange) and a client portal. Made the suite operable by AI agents (OpenAPI, llms.txt, Python SDK, CLI).
-- SequenceStack (US), workflow automation from sequence diagrams: moved diagram generation from a self-trained model on AWS to the OpenAI API in its early public days and built a chat-driven sequence-diagram generator. Built and led the Ruby on Rails backend from scratch as its only backend developer.
-- Everlast (US), AI health-coaching back office: built it from zero to production in about 3–4 months, frontend and backend. In-house workflow engine similar to a basic n8n; OpenAI-adapted messages and generated program content; delivery over Twilio and WhatsApp Business.
-- IBIDS (Dominican Republic), data and automation platform for public tenders: led the PHP to Ruby on Rails migration; built the opportunities dashboard, smart alerts and a SequenceStack integration.
-- Patriotlink (US), directory of free services for veterans: Elasticsearch search performance; zero-downtime Rails 5.x to 6.1 upgrade.
+- StealthMetrix (US), geospatial intelligence: leads the analytics platform, built end to end: large-scale data analysis on AWS, an LLM layer on Amazon Bedrock, multi-tenant identity and a client portal. Made the platform usable by AI agents.
+- SequenceStack (US), workflow automation: moved the product to LLM-powered generation early on and built the Ruby on Rails backend from scratch as its only backend developer.
+- Everlast (US), HealthTech: took the coaching platform from zero to production in a few months, frontend and backend, with AI-personalized messaging over WhatsApp.
+- IBIDS (Dominican Republic), public tenders: led the migration of a legacy PHP platform to Ruby on Rails and mentored a junior developer.
+- Patriotlink (US), veterans' services directory: improved search performance and led a zero-downtime Rails upgrade.
+- Designed the team's AI-assisted development workflow, with evals and automated quality gates.
 
 ## Projects
 
