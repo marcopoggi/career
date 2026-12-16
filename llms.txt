@@ -1,6 +1,6 @@
 # Marco Poggi
 
-> AI Engineer and full-stack developer based in Buenos Aires, Argentina (UTC-3), working remotely. 4+ years shipping production software for US and Latin American clients. LLM features in production since the early OpenAI API; Python, TypeScript, Ruby on Rails and Rust.
+> AI Engineer and full-stack developer based in Buenos Aires, Argentina (UTC-3), working remotely. 4+ years shipping production software for US and Latin American clients. LLM features in production since the early OpenAI API; Python, TypeScript, Ruby on Rails and Rust. Domains: geospatial and location intelligence, HealthTech, GovTech and public procurement, payments and multi-tenant B2B SaaS.
 
 - Full CV (HTML): https://marcopoggi.github.io/career/cv.html
 - CV (PDF): https://marcopoggi.github.io/career/cv.pdf
@@ -25,6 +25,8 @@ AI Engineer / Full-Stack Developer at ITCrowd (software services company), Aug 2
 - Convocado (convocado.com.ar), live in alpha: multi-tenant SaaS for sports-court bookings. TypeScript, Cloudflare Workers, Hono, Astro, Mercado Pago.
 
 ## Skills
+
+Domains: geospatial and location intelligence, HealthTech (health coaching, WhatsApp messaging), GovTech (public tenders, veteran services), payments (Mercado Pago), multi-tenant B2B SaaS, workflow automation.
 
 LLM integration, AI agents, tool calling, structured outputs, MCP, prompt and context engineering, token budgeting, evals, mutation testing. OpenAI API, Amazon Bedrock, Anthropic Claude API, Claude Agent SDK. Python (Django, FastAPI), TypeScript (React, Node.js, Hono), Ruby on Rails, Rust, SQL. PostgreSQL, Redis, Elasticsearch, DuckDB. AWS, Cloudflare Workers, Terraform, Docker, GitHub Actions, Keycloak.
 
