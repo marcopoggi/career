@@ -1,0 +1,33 @@
+# Marco Poggi
+
+> AI Engineer and full-stack developer based in Buenos Aires, Argentina (UTC-3), working remotely. 4+ years shipping production software for US and Latin American clients. LLM features in production since the early OpenAI API; Python, TypeScript, Ruby on Rails and Rust.
+
+- Full CV (HTML): https://marcopoggi.github.io/career/cv.html
+- CV (PDF): https://marcopoggi.github.io/career/cv.pdf
+- LinkedIn: https://linkedin.com/in/marcopoggi-dev
+- GitHub: https://github.com/marcopoggi
+- Email: mpoggideveloper@gmail.com
+
+## Experience
+
+AI Engineer / Full-Stack Developer at ITCrowd (software services company), Aug 2022 to present, remote. Client projects:
+
+- StealthMetrix (US), geospatial intelligence and location-data analytics suite: built the analytics platform end to end and lead it. Python analyses run as AWS Lambda functions over up to 100M rows; complex analyses finish in under 10 minutes; 80 production releases in 12 months. Built its LLM layer on Amazon Bedrock (open-weight models inside the client's AWS account) with token budgeting for a 128K context window. Also built the mission and area organizer, pluggable custom data sources, a multi-tenant Keycloak identity service (MFA, token exchange) and a client portal. Made the suite operable by AI agents (OpenAPI, llms.txt, Python SDK, CLI).
+- SequenceStack (US), workflow automation from sequence diagrams: moved diagram generation from a self-trained model on AWS to the OpenAI API in its early public days and built a chat-driven sequence-diagram generator. Built and led the Ruby on Rails backend from scratch as its only backend developer.
+- Everlast (US), AI health-coaching back office: built it from zero to production in about 3–4 months, frontend and backend. In-house workflow engine similar to a basic n8n; OpenAI-adapted messages and generated program content; delivery over Twilio and WhatsApp Business.
+- IBIDS (Dominican Republic), data and automation platform for public tenders: led the PHP to Ruby on Rails migration; built the opportunities dashboard, smart alerts and a SequenceStack integration.
+- Patriotlink (US), directory of free services for veterans: Elasticsearch search performance; zero-downtime Rails 5.x to 6.1 upgrade.
+
+## Projects
+
+- Clavalo (clavalo.com.ar), co-founder with a partner, Mar 2026 to present: football predictions and mini-games platform with 4,500+ registered users and strong reach in Brazil. Ruby on Rails 8, Hotwire, PWA.
+- Coconut, personal project: AI expense tracker with an LLM tool-calling chat agent. TypeScript, React, Express, PostgreSQL, Zod.
+- Convocado (convocado.com.ar), live in alpha: multi-tenant SaaS for sports-court bookings. TypeScript, Cloudflare Workers, Hono, Astro, Mercado Pago.
+
+## Skills
+
+LLM integration, AI agents, tool calling, structured outputs, MCP, prompt and context engineering, token budgeting, evals, mutation testing. OpenAI API, Amazon Bedrock, Anthropic Claude API, Claude Agent SDK. Python (Django, FastAPI), TypeScript (React, Node.js, Hono), Ruby on Rails, Rust, SQL. PostgreSQL, Redis, Elasticsearch, DuckDB. AWS, Cloudflare Workers, Terraform, Docker, GitHub Actions, Keycloak.
+
+## Education and languages
+
+ICT Analyst (Analista en TIC) coursework at Universidad Nacional de La Plata, 2019–2022, not completed. Completed core courses: Algorithms and Data Structures, Software Engineering, Computer Architecture, Programming 1 and 2, Python. Spanish (native), English (B2).
