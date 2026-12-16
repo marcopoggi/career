@@ -244,8 +244,8 @@
             <h2>Summary</h2>
             <p class="summary">
                 AI Engineer and full-stack developer with 4+ years shipping production software for US and Latin American clients.
-                I have shipped LLM features to production since the early OpenAI API, when I replaced a team's self-trained model with an LLM-powered generator.
-                I build products end to end, from a health-coaching platform taken from zero to production in about four months to the geospatial analytics platform
+                I have shipped LLM features to production since the early OpenAI API.
+                I build products end to end, from a health-coaching platform taken from zero to production in a few months to the geospatial analytics platform
                 I lead today, with its LLM layer on Amazon Bedrock. Domains: geospatial and location intelligence, HealthTech, GovTech and public procurement, payments and multi-tenant B2B SaaS. Core skills: LLM integration, AI agents and tool calling, workflow automation, multi-tenant SaaS,
                 evals and test gates for AI-written code. Python, TypeScript, Ruby on Rails and Rust. English B2.
             </p>
@@ -254,7 +254,7 @@
         <section>
             <h2>Skills</h2>
             <dl class="skills-table">
-                <div class="skills-row"><dt>Domains</dt><dd>Geospatial and location intelligence (location-data analytics, mission planning), HealthTech (health coaching, patient messaging over WhatsApp), GovTech (public tenders and procurement, veteran services), payments (Mercado Pago deposits, subscriptions, webhooks), multi-tenant B2B SaaS, workflow automation</dd></div>
+                <div class="skills-row"><dt>Domains</dt><dd>Geospatial and location intelligence, HealthTech (health coaching, patient messaging over WhatsApp), GovTech (public tenders and procurement, veteran services), payments (Mercado Pago deposits, subscriptions, webhooks), multi-tenant B2B SaaS, workflow automation</dd></div>
                 <div class="skills-row"><dt>AI / LLM</dt><dd>LLM integration, AI agents, tool calling (function calling), structured outputs (Zod, JSON Schema), MCP (Model Context Protocol), prompt and context engineering, token budgeting, content generation, workflow automation, Claude Code (skills, subagents, hooks)</dd></div>
                 <div class="skills-row"><dt>LLM APIs</dt><dd>OpenAI API, Amazon Bedrock (Converse API), Anthropic Claude API, Google Gemini API, Claude Agent SDK, tiktoken</dd></div>
                 <div class="skills-row"><dt>Evals and testing</dt><dd>Agent and skill evals against a baseline model, mutation testing (mutmut, Stryker), AI code review agents, pytest, RSpec, Vitest, E2E browser tests</dd></div>
@@ -271,38 +271,37 @@
             <h3>AI Engineer / Full-Stack Developer, ITCrowd</h3>
             <p class="job-sub"><span class="period">Aug 2022 – Present</span> · Remote · Software services company, client projects in the US and Latin America</p>
 
-            <h4>StealthMetrix, US client: geospatial intelligence and location-data analytics suite</h4>
+            <h4>StealthMetrix, US client: geospatial intelligence suite</h4>
             <ul>
-                <li>Built the suite's analytics platform end to end and lead its development: Python analyses run as AWS Lambda functions over a mission's location data and produce reports, such as where people sleep and work in an area, devices that share places or points of interest, and a device's route over a date range. Analyses run over up to 100M rows; complex ones finish in under 10 minutes. 80 production releases in 12 months.</li>
-                <li>Built its LLM layer: open-weight LLMs on Amazon Bedrock inside the client's AWS account (no customer data leaves it) and OpenAI for development, model settings changeable at runtime, tiktoken token budgeting for a 128K context window, and a fan-out mode with per-call budgets, throttling retries and concurrency caps.</li>
-                <li>Built the mission and area organizer, my first product in the suite: map-based missions that group areas, each pulling datasets from an external location-data provider and from pluggable custom data sources defined as an API call or custom code that can chain calls and filter results.</li>
-                <li>Built the multi-tenant identity service on Keycloak (users, roles, MFA, shared profiles across apps, token exchange between services) and a portal that gives non-technical clients a high-level view of their missions, analyses and reports.</li>
-                <li>Made the suite operable by AI agents (REST API with OpenAPI and llms.txt docs, a Python SDK and a suite-wide CLI) and designed the team's AI-assisted development workflow: a Claude Code plugin with 20+ skills, a review subagent, hooks, MCP integrations, and quality gates (mutation testing, AI code review, evals against a baseline model).</li>
-                <li>Contributed to multi-tenant AWS infrastructure with one AWS account per tenant (ECS, RDS, Terraform, Terragrunt) and to infrastructure agents on the Claude Agent SDK and Amazon Bedrock that propose fixes as pull requests. Stack: Python, Django, PostgreSQL, Celery, Redis, React, TypeScript.</li>
+                <li>Lead the suite's analytics platform, built end to end: large-scale data analysis on AWS, an LLM layer on Amazon Bedrock, multi-tenant identity and a client portal.</li>
+                <li>Made the platform usable by AI agents through its API, SDK and CLI, and contributed to its multi-tenant AWS infrastructure. Stack: Python, Django, PostgreSQL, Celery, Redis, React, TypeScript.</li>
             </ul>
 
-            <h4>SequenceStack, US client: workflow automation from sequence diagrams</h4>
+            <h4>SequenceStack, US client: workflow automation (B2B SaaS)</h4>
             <ul>
-                <li>Moved the product's diagram generation from a self-trained model on AWS to the OpenAI API in its early public days, and built a chat-driven generator of complex sequence diagrams: actors, components and their configuration, actions, connections, events and scenarios.</li>
-                <li>Built and led the Ruby on Rails backend from scratch as its only backend developer: complex business logic, the product's REST API and background workers. Contributed to the React frontend and its design in a two-person frontend team.</li>
+                <li>Moved the product to LLM-powered generation early on, with the OpenAI API.</li>
+                <li>Built and led the Ruby on Rails backend from scratch as its only backend developer; contributed to the React frontend.</li>
             </ul>
 
-            <h4>Everlast, US client: AI health-coaching back office (HealthTech)</h4>
+            <h4>Everlast, US client: health-coaching platform (HealthTech)</h4>
             <ul>
-                <li>Built the product from zero to production in about 3–4 months, frontend and backend, in a very small team (Ruby on Rails, PostgreSQL JSONB, Sidekiq).</li>
-                <li>Designed an in-house workflow engine, similar to a basic n8n: coaching managers build programs from message templates, reply options and branches on each client's answer, with the images and videos sent at each step.</li>
-                <li>Used the OpenAI API to adapt messages to each client and program and to generate program content (options, answers, help and progress messages), delivered over Twilio and WhatsApp Business.</li>
+                <li>Took the platform from zero to production in a few months, frontend and backend, in a very small team (Ruby on Rails, PostgreSQL, Sidekiq).</li>
+                <li>Built AI-personalized coaching messages with the OpenAI API, delivered over WhatsApp.</li>
             </ul>
 
-            <h4>IBIDS, Dominican Republic client: data and automation platform for winning public tenders (GovTech)</h4>
+            <h4>IBIDS, Dominican Republic client: public tenders platform (GovTech)</h4>
             <ul>
-                <li>Led the full migration of the legacy PHP platform to Ruby on Rails and PostgreSQL, designed the new architecture and mentored a junior developer.</li>
-                <li>Built the tender-opportunities dashboard, smart alerts and an integration with SequenceStack so the client could run its automated processes there.</li>
+                <li>Led the migration of a legacy PHP platform to Ruby on Rails and PostgreSQL and mentored a junior developer.</li>
             </ul>
 
-            <h4>Patriotlink, US client: directory of free, vetted services for veterans (GovTech)</h4>
+            <h4>Patriotlink, US client: veterans' services directory (GovTech)</h4>
             <ul>
-                <li>Improved the performance of a slow production app, mainly in Elasticsearch: learned it on the job and reworked program search and keyword matching. Led a zero-downtime Rails 5.x to 6.1 upgrade and maintained Sidekiq background jobs.</li>
+                <li>Improved search performance (Elasticsearch) and led a zero-downtime Rails upgrade.</li>
+            </ul>
+
+            <h4>Team workflow</h4>
+            <ul>
+                <li>Designed the team's AI-assisted development workflow, with evals and automated quality gates.</li>
             </ul>
         </section>
 
