@@ -11,7 +11,7 @@ Live at https://marcopoggi.github.io/career/ (GitHub Pages, deployed from `main`
 ├── llms.txt              # Plain-text profile for AI tools
 ├── sitemap.xml
 ├── favicon.svg, favicon-32.png, apple-touch-icon.png
-└── img/og-marco-poggi.jpg  # Link preview card
+└── img/                  # Portrait and link preview card
 ```
 
 All the page text is in `index.html`; the Spanish copy sits next to each English line in `data-es`.
