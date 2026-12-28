@@ -1,0 +1,36 @@
+# Marco Poggi
+
+> AI Engineer and full-stack developer based in Buenos Aires, Argentina (UTC-3), working remotely. 4+ years shipping production software for US and Latin American clients. LLM features in production since the early OpenAI API; Python, TypeScript, Ruby on Rails and Rust. Domains: HealthTech, GovTech and public procurement, payments and multi-tenant B2B SaaS.
+
+- Full CV (HTML): https://marcopoggi.github.io/career/cv.html
+- CV (PDF): https://marcopoggi.github.io/career/cv.pdf
+- LinkedIn: https://linkedin.com/in/marcopoggi-dev
+- GitHub: https://github.com/marcopoggi
+- Email: mpoggideveloper@gmail.com
+
+## Experience
+
+AI Engineer / Full-Stack Developer at ITCrowd (software services company), Aug 2022 to present, remote. Client projects:
+
+- Current client (US, confidential): full-stack and AI engineering on a private product with Python, Django, React and AWS.
+- SequenceStack (US), workflow automation: moved the product to LLM-powered generation early on and built the Ruby on Rails backend from scratch as its only backend developer.
+- Everlast (US), HealthTech: took the coaching platform from zero to production in a few months, frontend and backend, with AI-personalized messaging over WhatsApp.
+- IBIDS (Dominican Republic), public tenders: led the migration of a legacy PHP platform to Ruby on Rails and mentored a junior developer.
+- Patriotlink (US), veterans' services directory: improved search performance and led a zero-downtime Rails upgrade.
+- Designed the team's AI-assisted development workflow, with evals and automated quality gates.
+
+## Projects
+
+- Clavalo (clavalo.com.ar), co-founder with a partner, Mar 2026 to present: football predictions and mini-games platform with 4,500+ registered users and strong reach in Brazil. Ruby on Rails 8, Hotwire, PWA.
+- Coconut, personal project: AI expense tracker with an LLM tool-calling chat agent. TypeScript, React, Express, PostgreSQL, Zod.
+- Convocado (convocado.com.ar), live in alpha: multi-tenant SaaS for sports-court bookings. TypeScript, Cloudflare Workers, Hono, Astro, Mercado Pago.
+
+## Skills
+
+Domains: HealthTech (health coaching, WhatsApp messaging), GovTech (public tenders, veteran services), payments (Mercado Pago), multi-tenant B2B SaaS, workflow automation.
+
+LLM integration, AI agents, tool calling, structured outputs, MCP, prompt and context engineering, token budgeting, evals, mutation testing. OpenAI API, Amazon Bedrock, Anthropic Claude API, Claude Agent SDK. Python (Django, FastAPI), TypeScript (React, Node.js, Hono), Ruby on Rails, Rust, SQL. PostgreSQL, Redis, Elasticsearch, DuckDB. AWS, Cloudflare Workers, Terraform, Docker, GitHub Actions, Keycloak.
+
+## Education and languages
+
+ICT Analyst (Analista en TIC) coursework at Universidad Nacional de La Plata, 2019–2022, not completed. Completed core courses: Algorithms and Data Structures, Software Engineering, Computer Architecture, Programming 1 and 2, Python. Spanish (native), English (B2).
