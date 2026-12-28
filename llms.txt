@@ -1,6 +1,6 @@
 # Marco Poggi
 
-> AI Engineer and full-stack developer based in Buenos Aires, Argentina (UTC-3), working remotely. 4+ years shipping production software for US and Latin American clients. LLM features in production since the early OpenAI API; Python, TypeScript, Ruby on Rails and Rust. Domains: HealthTech, GovTech and public procurement, payments and multi-tenant B2B SaaS.
+> Full-stack developer and AI Engineer based in Buenos Aires, Argentina (UTC-3), working remotely, in software since 2022. Ruby on Rails first, today mostly Python on AWS and LLMs. Domains: geospatial data analysis, workflow automation, HealthTech, GovTech, payments and multi-tenant B2B SaaS.
 
 - Full CV (HTML): https://marcopoggi.github.io/career/cv.html
 - CV (PDF): https://marcopoggi.github.io/career/cv.pdf
@@ -12,22 +12,22 @@
 
 AI Engineer / Full-Stack Developer at ITCrowd (software services company), Aug 2022 to present, remote. Client projects:
 
-- Current client (US, confidential): full-stack and AI engineering on a private product with Python, Django, React and AWS.
-- SequenceStack (US), workflow automation: moved the product to LLM-powered generation early on and built the Ruby on Rails backend from scratch as its only backend developer.
-- Everlast (US), HealthTech: took the coaching platform from zero to production in a few months, frontend and backend, with AI-personalized messaging over WhatsApp.
-- IBIDS (Dominican Republic), public tenders: led the migration of a legacy PHP platform to Ruby on Rails and mentored a junior developer.
-- Patriotlink (US), veterans' services directory: improved search performance and led a zero-downtime Rails upgrade.
+- 2025 – Present: Geospatial data analysis platform, US client. Lead the development of its analytics platform: large-scale analysis of location data in Python on AWS, with LLM features on Amazon Bedrock. Made it usable by AI agents through its API, SDK and CLI. Stack: Python, Django, PostgreSQL, Celery, Redis, React, TypeScript.
+- 2023, late 2024 – 2025: Workflow automation product (B2B SaaS), US client. Built and led the Ruby on Rails backend from scratch as its only backend developer; contributed to the React frontend. Moved the product’s AI to the OpenAI API in its early days, with a chat that generates sequence diagrams.
+- 2024: Health-coaching platform (HealthTech), US client. Built it from zero to production in a few months, frontend and backend, in a very small team (Ruby on Rails, PostgreSQL, Sidekiq). Coaching messages adapted to each person with the OpenAI API and sent over WhatsApp.
+- 2024: Public tenders platform (GovTech), Dominican Republic client. Led the migration from a legacy PHP platform to Ruby on Rails and PostgreSQL and mentored a junior developer.
+- 2022, 2024: Directory of services for veterans (GovTech), US client. Improved search performance (Elasticsearch), maintained Sidekiq background jobs and led a zero-downtime Rails upgrade.
+- 2022: Internal project. First project at the company, before moving to client work.
 - Designed the team's AI-assisted development workflow, with evals and automated quality gates.
 
 ## Projects
 
-- Clavalo (clavalo.com.ar), co-founder with a partner, Mar 2026 to present: football predictions and mini-games platform with 4,500+ registered users and strong reach in Brazil. Ruby on Rails 8, Hotwire, PWA.
-- Coconut, personal project: AI expense tracker with an LLM tool-calling chat agent. TypeScript, React, Express, PostgreSQL, Zod.
-- Convocado (convocado.com.ar), live in alpha: multi-tenant SaaS for sports-court bookings. TypeScript, Cloudflare Workers, Hono, Astro, Mercado Pago.
+- Clavalo (clavalo.com.ar), co-founder with a partner, started Mar 2026, launched June 2026: football predictions and mini-games platform with 4,500+ registered users and strong reach in Brazil. Ruby on Rails 8, Hotwire, PWA.
+- Convocado (convocado.com.ar), co-founder, Nov 2026 to present, live in alpha: multi-tenant SaaS for sports-court bookings. TypeScript, Cloudflare Workers, Hono, Astro, Mercado Pago.
 
 ## Skills
 
-Domains: HealthTech (health coaching, WhatsApp messaging), GovTech (public tenders, veteran services), payments (Mercado Pago), multi-tenant B2B SaaS, workflow automation.
+Domains: geospatial data analysis, HealthTech (health coaching, WhatsApp messaging), GovTech (public tenders, veteran services), payments (Mercado Pago), multi-tenant B2B SaaS, workflow automation.
 
 LLM integration, AI agents, tool calling, structured outputs, MCP, prompt and context engineering, token budgeting, evals, mutation testing. OpenAI API, Amazon Bedrock, Anthropic Claude API, Claude Agent SDK. Python (Django, FastAPI), TypeScript (React, Node.js, Hono), Ruby on Rails, Rust, SQL. PostgreSQL, Redis, Elasticsearch, DuckDB. AWS, Cloudflare Workers, Terraform, Docker, GitHub Actions, Keycloak.
 
